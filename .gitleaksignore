@@ -1,0 +1,5 @@
+# py_webauthn authenticatorData fixtures: SHA-256("localhost"), flags and a sign count, all public.
+test/authentication_test.dart:generic-api-key:211
+test/support/fixtures.dart:generic-api-key:140
+test/support/fixtures.dart:generic-api-key:155
+test/support/fixtures.dart:generic-api-key:170

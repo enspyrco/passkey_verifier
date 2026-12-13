@@ -1,0 +1,19 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+plugins:
+  is_lint_rules:
+    version: ^0.1.4
+    diagnostics:
+      no_dynamic: true
+      no_cast_from_untyped: true
+      no_default_on_closed_type: true
+      no_ignore_comment: true
+      no_json_object_check: true
+      no_string_literal_compare: true
+      no_visible_for_testing: true
