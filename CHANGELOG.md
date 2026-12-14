@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Shorter pubspec description, within pub.dev's 180-character limit.
+
 ## 0.1.0
 
 - `PasskeyVerifier.verifyRegistration` for the `none` attestation with an

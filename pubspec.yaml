@@ -1,9 +1,9 @@
 name: passkey_verifier
 description: >-
   Verifies passkey (WebAuthn) registration and sign-in responses on a Dart
-  server. ES256 keys and the "none" attestation only, ported from py_webauthn;
-  everything else is refused with a typed reason.
-version: 0.1.0
+  server. ES256 and "none" attestation only, ported from py_webauthn; anything
+  else gets a typed refusal.
+version: 0.1.1
 repository: https://github.com/enspyrco/passkey_verifier
 issue_tracker: https://github.com/enspyrco/passkey_verifier/issues
 topics:
